@@ -1,0 +1,496 @@
+
+{
+	"pages": [ {
+		"path": "pages/index/index",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "首页"
+		}
+	},{
+		"path": "pages/login/login",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "登录"
+		}
+	}, {
+		"path": "pages/register/register",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "注册"
+		}
+	}, {
+		"path": "pages/forget/forget",
+		"style": {
+			"navigationBarBackgroundColor": "#27357C",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "忘记密码"
+		}
+	}, {
+		"path": "pages/center/center",
+		"style": {
+			"navigationBarBackgroundColor": "#FFFFFF",
+			"navigationBarTextStyle": "black",
+			"navigationBarTitleText": "我的"
+		}
+	}, {
+		"path": "pages/user-info/user-info",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "用户信息"
+		}
+	}
+	, {
+		"path": "pages/chat/chat",
+		"style": {
+			"navigationBarTitleText": "ai问诊"
+		}
+	}
+	,{
+		"path": "pages/huanzhe/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "患者"
+		}
+	},{
+		"path": "pages/huanzhe/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "患者"
+		}
+	}
+	,{
+		"path": "pages/huanzhe/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "患者"
+		}
+	}
+	,{
+		"path": "pages/yisheng/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "医生"
+		}
+	},{
+		"path": "pages/yisheng/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "医生"
+		}
+	}
+	,{
+		"path": "pages/yisheng/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "医生"
+		}
+	}
+	,{
+		"path": "pages/bingshidangan/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "病史档案"
+		}
+	},{
+		"path": "pages/bingshidangan/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "病史档案"
+		}
+	}
+	,{
+		"path": "pages/bingshidangan/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "病史档案"
+		}
+	}
+	,{
+		"path": "pages/jiankangdangan/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "健康档案"
+		}
+	},{
+		"path": "pages/jiankangdangan/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "健康档案"
+		}
+	}
+	,{
+		"path": "pages/jiankangdangan/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "健康档案"
+		}
+	}
+	,{
+		"path": "pages/keshixinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "科室信息"
+		}
+	},{
+		"path": "pages/keshixinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "科室信息"
+		}
+	}
+	,{
+		"path": "pages/keshixinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "科室信息"
+		}
+	}
+	,{
+		"path": "pages/paibanxinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "排班信息"
+		}
+	},{
+		"path": "pages/paibanxinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "排班信息"
+		}
+	}
+	,{
+		"path": "pages/paibanxinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "排班信息"
+		}
+	}
+	,{
+		"path": "pages/zaixianyuyue/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "在线预约"
+		}
+	},{
+		"path": "pages/zaixianyuyue/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "在线预约"
+		}
+	}
+	,{
+		"path": "pages/zaixianyuyue/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "在线预约"
+		}
+	}
+	,{
+		"path": "pages/dianzichufang/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "电子处方"
+		}
+	},{
+		"path": "pages/dianzichufang/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "电子处方"
+		}
+	}
+	,{
+		"path": "pages/dianzichufang/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "电子处方"
+		}
+	}
+	,{
+		"path": "pages/dianzibingli/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "电子病历"
+		}
+	},{
+		"path": "pages/dianzibingli/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "电子病历"
+		}
+	}
+	,{
+		"path": "pages/dianzibingli/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "电子病历"
+		}
+	}
+	,{
+		"path": "pages/chatmessage/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "消息表"
+		}
+	},{
+		"path": "pages/chatmessage/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "消息表"
+		}
+	}
+	,{
+		"path": "pages/chatmessage/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "消息表"
+		}
+	}
+	,{
+		"path": "pages/friend/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "好友表"
+		}
+	},{
+		"path": "pages/friend/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "好友表"
+		}
+	}
+	,{
+		"path": "pages/friend/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "好友表"
+		}
+	}
+	,{
+		"path": "pages/syslog/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "系统日志"
+		}
+	},{
+		"path": "pages/syslog/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "系统日志"
+		}
+	}
+	,{
+		"path": "pages/syslog/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "系统日志"
+		}
+	}
+	,{
+		"path": "pages/popupremind/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "弹窗提醒"
+		}
+	},{
+		"path": "pages/popupremind/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "弹窗提醒"
+		}
+	}
+	,{
+		"path": "pages/popupremind/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "弹窗提醒"
+		}
+	}
+	,{
+		"path": "pages/storeup/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "收藏表"
+		}
+	},{
+		"path": "pages/storeup/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "收藏表"
+		}
+	}
+	,{
+		"path": "pages/storeup/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "收藏表"
+		}
+	}
+	,{
+		"path": "pages/smsregistercode/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "短信验证码"
+		}
+	},{
+		"path": "pages/smsregistercode/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "短信验证码"
+		}
+	}
+	,{
+		"path": "pages/smsregistercode/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "短信验证码"
+		}
+	}
+	,{
+		"path": "pages/users/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "管理员"
+		}
+	},{
+		"path": "pages/users/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "管理员"
+		}
+	}
+	,{
+		"path": "pages/users/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "管理员"
+		}
+	}
+	,{
+		"path": "pages/discusspaibanxinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "评论"
+		}
+	},{
+		"path": "pages/discusspaibanxinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "评论"
+		}
+	}
+	,{
+		"path": "pages/discusspaibanxinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "评论"
+		}
+	}
+	, {
+		"path": "pages/pay-confirm/pay-confirm",
+		"style": {
+			"navigationBarTitleText": "确认支付"
+		}
+	}
+    ,{
+        "path": "common/linkOthers/linkOthers",
+        "style": {
+			"navigationBarBackgroundColor": "#007FCA",
+			"navigationBarTextStyle": "white"
+        }
+    }
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "医患通app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#E4E4E4",
+		"selectedColor": "#AFF3F5",
+		"borderStyle": "white",
+		"backgroundColor": "#219BE8",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"iconPath": "static/tabs/index.png",
+				"selectedIconPath": "static/tabs/index1.png",
+				"text": "首页"
+			}
+			
+
+			,{
+				"pagePath": "pages/paibanxinxi/list",
+				"iconPath": "/static/tabs/icon1.png",
+				"selectedIconPath": "/static/tabs/icon1_act.png",
+				"text": "排班信息"
+			}
+
+
+
+
+
+			,{
+				"pagePath": "pages/center/center",
+				"iconPath": "static/tabs/mine.png",
+				"selectedIconPath": "static/tabs/mine1.png",
+				"text": "我的"
+			}
+		]
+	}
+}

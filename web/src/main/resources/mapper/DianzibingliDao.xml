@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.dao.DianzibingliDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.entity.DianzibingliEntity" id="dianzibingliMap">
+        <result property="binglibianhao" column="binglibianhao"/>
+        <result property="zhanghao" column="zhanghao"/>
+        <result property="xingming" column="xingming"/>
+        <result property="nianling" column="nianling"/>
+        <result property="binglifengmian" column="binglifengmian"/>
+        <result property="jiuzhenriqi" column="jiuzhenriqi"/>
+        <result property="zhusu" column="zhusu"/>
+        <result property="xianbingshi" column="xianbingshi"/>
+        <result property="jiwangshi" column="jiwangshi"/>
+        <result property="guominshi" column="guominshi"/>
+        <result property="gerenshi" column="gerenshi"/>
+        <result property="jiazushi" column="jiazushi"/>
+        <result property="jianchabaogao" column="jianchabaogao"/>
+        <result property="jianchajieguo" column="jianchajieguo"/>
+        <result property="zhenduanjielun" column="zhenduanjielun"/>
+        <result property="hulijianyi" column="hulijianyi"/>
+        <result property="yishengzhanghao" column="yishengzhanghao"/>
+        <result property="yishengxingming" column="yishengxingming"/>
+        <result property="lianxifangshi" column="lianxifangshi"/>
+        <result property="keshi" column="keshi"/>
+        <result property="zhicheng" column="zhicheng"/>
+        <result property="zhuanzhang" column="zhuanzhang"/>
+        <result property="crossuserid" column="crossuserid"/>
+        <result property="crossrefid" column="crossrefid"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.entity.vo.DianzibingliVO" >
+		SELECT * FROM dianzibingli  dianzibingli         
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.entity.vo.DianzibingliVO" >
+		SELECT  dianzibingli.* FROM dianzibingli  dianzibingli 	
+ 		<where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.entity.view.DianzibingliView" >
+
+		SELECT  dianzibingli.* FROM dianzibingli  dianzibingli 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.entity.view.DianzibingliView" >
+		SELECT * FROM dianzibingli  dianzibingli <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>
